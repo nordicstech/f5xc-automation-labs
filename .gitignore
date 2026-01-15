@@ -1,0 +1,12 @@
+.idea/
+docs/_build/
+_build/
+docs/errors.txt
+.DS_Store
+.vscode
+.terraform/
+*.managed.publishsettings
+.terraform.tfstate.lock.info
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
